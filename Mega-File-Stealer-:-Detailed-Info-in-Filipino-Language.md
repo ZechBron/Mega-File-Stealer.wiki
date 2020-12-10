@@ -1,4 +1,5 @@
 <div align="center">
+
 # Mega File Stealer [![Version](https://img.shields.io/badge/version-2.3-blue?style=flat)](https://github.com/ZechBron)
 
 [![Created By: Zech Bron](https://img.shields.io/badge/Coded%20By-Zech%20Bron-red?style=for-the-badge&logo=github)](https://github.com/ZechBron)

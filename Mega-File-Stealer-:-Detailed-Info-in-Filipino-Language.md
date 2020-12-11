@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Mega File Stealer [![Version](https://img.shields.io/badge/version-2.3-blue?style=flat-square)](https://github.com/ZechBron)
 
 [![Created By: Zech Bron](https://img.shields.io/badge/Coded%20By-Zech%20Bron-red?style=for-the-badge&logo=github)](https://github.com/ZechBron)
 
-![GitHub watchers](https://img.shields.io/github/watchers/ZechBron/Mega-File-Stealer?label=Watchers&style=flat-square)	![GitHub Repo stars](https://img.shields.io/github/stars/ZechBron/Mega-File-Stealer?label=Stars?style=flat-square)	![GitHub forks](https://img.shields.io/github/forks/ZechBron/Mega-File-Stealer?label=Forks-&style=flat-square)
+![GitHub watchers](https://img.shields.io/github/watchers/ZechBron/Mega-File-Stealer?label=Watchers&style=flat-square)	![GitHub Repo stars](https://img.shields.io/github/stars/ZechBron/Mega-File-Stealer?label=Stars&style=flat-square)	![GitHub forks](https://img.shields.io/github/forks/ZechBron/Mega-File-Stealer?label=Forks&style=flat-square)
 
 </div>
 
